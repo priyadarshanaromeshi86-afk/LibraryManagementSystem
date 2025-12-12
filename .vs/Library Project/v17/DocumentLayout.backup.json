@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|c:\\users\\romeshia\\documents\\rom\\lms\\lms\\library project\\book_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\book_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\login_to_system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\login_to_system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\user_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\user_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\user_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\user_register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\main_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\main_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\researvation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\researvation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\login_to_system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\login_to_system.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\loan_return.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\loan_return.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\bookinquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\bookinquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\library project\\main_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7C92123-8BD8-400C-96EA-6BB7FADCADA3}|Library Project\\Library Project.csproj|solutionrelative:library project\\main_dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 249,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User_Register.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\User_Register.cs",
+              "RelativeDocumentMoniker": "Library Project\\User_Register.cs",
+              "ToolTip": "C:\\Users\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\User_Register.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\User_Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:07:23.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User_Register.cs",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\User_Register.cs",
+              "RelativeDocumentMoniker": "Library Project\\User_Register.cs",
+              "ToolTip": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\User_Register.cs",
+              "RelativeToolTip": "Library Project\\User_Register.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvxcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:06:56.714Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login_to_System.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Login_to_System.cs",
+              "RelativeDocumentMoniker": "Library Project\\Login_to_System.cs",
+              "ToolTip": "C:\\Users\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Login_to_System.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Login_to_System.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:00:16.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Program.cs",
+              "RelativeDocumentMoniker": "Library Project\\Program.cs",
+              "ToolTip": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Program.cs",
+              "RelativeToolTip": "Library Project\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:36:54.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Book_Register.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Book_Register.cs",
+              "RelativeDocumentMoniker": "Library Project\\Book_Register.cs",
+              "ToolTip": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Book_Register.cs [Design]",
+              "RelativeToolTip": "Library Project\\Book_Register.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:09:32.694Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Main_Dashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Main_Dashboard.cs",
+              "RelativeDocumentMoniker": "Library Project\\Main_Dashboard.cs",
+              "ToolTip": "C:\\Users\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Main_Dashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Main_Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:04:05.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Loan_Return.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Loan_Return.cs",
+              "RelativeDocumentMoniker": "Library Project\\Loan_Return.cs",
+              "ToolTip": "C:\\Users\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Loan_Return.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Loan_Return.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:11:47.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Database.cs",
+              "RelativeDocumentMoniker": "Library Project\\Database.cs",
+              "ToolTip": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Database.cs",
+              "RelativeToolTip": "Library Project\\Database.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAlwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:30:27.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login_to_System.cs",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Login_to_System.cs",
+              "RelativeDocumentMoniker": "Library Project\\Login_to_System.cs",
+              "ToolTip": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Login_to_System.cs",
+              "RelativeToolTip": "Library Project\\Login_to_System.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvxgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:03:53.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Researvation.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Researvation.cs",
+              "RelativeDocumentMoniker": "Library Project\\Researvation.cs",
+              "ToolTip": "C:\\Users\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Researvation.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\Researvation.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:20:41.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BookInquiry.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\BookInquiry.cs",
+              "RelativeDocumentMoniker": "Library Project\\BookInquiry.cs",
+              "ToolTip": "C:\\Users\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\BookInquiry.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\dulan\\Downloads\\C149358\\Client 02 C149358\\Library Project\\Library Project\\BookInquiry.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:18:52.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Main_Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Main_Dashboard.cs",
+              "RelativeDocumentMoniker": "Library Project\\Main_Dashboard.cs",
+              "ToolTip": "C:\\Users\\romeshia\\Documents\\rom\\LMS\\LMS\\Library Project\\Main_Dashboard.cs",
+              "RelativeToolTip": "Library Project\\Main_Dashboard.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwvzoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T14:05:33.103Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library Project.csproj.AssemblyReference.cache
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.BookInquiry.resources
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.Book_Register.resources
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.Login_to_System.resources
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.Main_Dashboard.resources
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.Properties.Resources.resources
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.Researvation.resources
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.User_Register.resources
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library Project.csproj.GenerateResource.cache
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library Project.csproj.CoreCompileInputs.cache
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\bin\Debug\Library Project.exe.config
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\bin\Debug\Library Project.exe
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\bin\Debug\Library Project.pdb
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library Project.exe
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library Project.pdb
+D:\{BACKUP}\Disc P\Assignment Workspace\IMBS Final project\March\Client 02\Library Project\Library Project\obj\Debug\Library_Project.Loan_Return.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\bin\Debug\Library Project.exe.config
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\bin\Debug\Library Project.exe
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\bin\Debug\Library Project.pdb
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library Project.csproj.AssemblyReference.cache
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library Project.exe.config
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.BookInquiry.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.Book_Register.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.Loan_Return.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.Login_to_System.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.Main_Dashboard.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.Properties.Resources.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.Researvation.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library_Project.User_Register.resources
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library Project.csproj.GenerateResource.cache
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library Project.csproj.CoreCompileInputs.cache
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library Project.exe
+C:\Users\dulan\Downloads\C149358\Client 02 C149358\Library Project\Library Project\obj\Debug\Library Project.pdb
+C:\Users\romeshia\Downloads\LMS\LMS\Library Project\obj\Debug\Library Project.csproj.AssemblyReference.cache
+C:\Users\romeshia\Downloads\LMS\LMS\Library Project\obj\Debug\Library Project.exe.config
+C:\Users\romeshia\Downloads\LMS\LMS\Library Project\obj\Debug\Library Project.exe
+C:\Users\romeshia\Downloads\LMS\LMS\Library Project\obj\Debug\Library Project.pdb
+C:\Users\romeshia\Documents\rom\LMS\LMS\Library Project\obj\Debug\Library Project.csproj.AssemblyReference.cache
+C:\Users\romeshia\Documents\rom\LMS\LMS\Library Project\obj\Debug\Library Project.exe.config
+C:\Users\romeshia\Documents\rom\LMS\LMS\Library Project\obj\Debug\Library Project.exe
+C:\Users\romeshia\Documents\rom\LMS\LMS\Library Project\obj\Debug\Library Project.pdb
